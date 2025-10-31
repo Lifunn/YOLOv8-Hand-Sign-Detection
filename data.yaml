@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 26
+names: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z']
+
+roboflow:
+  workspace: 855492-stud-unive-it
+  project: american-sign-language-letters-dataset
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/855492-stud-unive-it/american-sign-language-letters-dataset/dataset/6
